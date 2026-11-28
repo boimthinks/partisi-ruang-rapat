@@ -4,7 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import CtaSection from '../../components/CtaSection.astro';
 import { Cpu, ArrowRight, Calendar, Tag, ShieldCheck } from '@lucide/astro';
 
-const teknisArtikel = await getCollection('artikel', ({ data }) => data.label === 'teknis');
+const teknisArtikel = await getCollection('artikel', ({ data }) => data.label === 'teknis' && !data.draft);
 // Urutkan tanggal terbaru
 teknisArtikel.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 

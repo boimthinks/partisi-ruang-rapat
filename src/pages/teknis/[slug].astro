@@ -7,7 +7,7 @@ import GoogleSourcePreferences from '../../components/GoogleSourcePreferences.as
 import { ArrowLeft, ArrowRight, Calendar, User, Phone, Calculator, CheckCircle2 } from '@lucide/astro';
 
 export async function getStaticPaths() {
-  const teknisEntries = await getCollection('artikel', ({ data }) => data.label === 'teknis');
+  const teknisEntries = await getCollection('artikel', ({ data }) => data.label === 'teknis' && !data.draft);
   return teknisEntries.map((entry) => ({
     params: { slug: entry.id },
     props: { entry },

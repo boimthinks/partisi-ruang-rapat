@@ -23,7 +23,7 @@ const {
 } = Astro.props;
 
 // Ambil semua artikel bertipe teknis selain artikel yang sedang dibuka
-const allTeknis = await getCollection('artikel', ({ data, id }) => data.label === 'teknis' && id !== currentSlug);
+const allTeknis = await getCollection('artikel', ({ data, id }) => data.label === 'teknis' && !data.draft && id !== currentSlug);
 
 // Urutkan artikel terkait dengan prioritas kesesuaian tipe / sektor aplikasi
 const sortedTeknis = allTeknis.sort((a, b) => {

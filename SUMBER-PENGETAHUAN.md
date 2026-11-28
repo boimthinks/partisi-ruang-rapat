@@ -251,6 +251,7 @@ Berikut adalah daftar artikel yang telah terbit dan aktif di website:
 3. `/teknis/sistem-rel-gantung/` (Rekayasa Sistem Rel Gantung Partisi Ruang Rapat Akustik)
 4. `/teknis/cara-kerja-mechanical-jack-partisi-geser/` (Cara Kerja Mechanical Jack Partisi Geser Ruang Rapat)
 5. `/teknis/flanking-path-rongga-plafon-baffle-akustik/` (Analisis Flanking Path Plafon dan Solusi Baffle Akustik)
+6. `/teknis/perbedaan-parameter-stc-dan-decibel-partisi-geser/` (Perbedaan Parameter STC dan Decibel pada Partisi Geser)
 
 ### C. Rubrik Proyek (`/proyek/`)
 1. `/proyek/sorepa-pro-kantor-dinas-perumahan-surabaya/` (Partisi Sorepa Pro Ruang Rapat Pimpinan Dinas Perumahan Surabaya)

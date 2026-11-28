@@ -24,7 +24,7 @@ const {
 } = Astro.props;
 
 // Ambil semua artikel bertipe blog selain artikel yang sedang dibuka
-const allBlog = await getCollection('artikel', ({ data, id }) => data.label === 'blog' && id !== currentSlug);
+const allBlog = await getCollection('artikel', ({ data, id }) => data.label === 'blog' && !data.draft && id !== currentSlug);
 
 // Urutkan artikel terkait dengan prioritas kesesuaian sektor aplikasi
 const sortedBlog = allBlog.sort((a, b) => {

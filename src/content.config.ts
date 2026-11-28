@@ -14,6 +14,7 @@ const artikel = defineCollection({
     lokasi: z.string().optional(),
     image: z.string().optional(),
     author: z.string().default('Tim Teknis Pireki'),
+    draft: z.boolean().default(false),
   }),
 });
 

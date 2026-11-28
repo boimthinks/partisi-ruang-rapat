@@ -51,7 +51,7 @@ Status: [Prioritas Utama]
 
 #### Kluster B: Fisika Bangunan & Sains Redam Suara
 9. Analisis Perbedaan Redam Suara Frekuensi Rendah Bass dan Vokal Percakapan pada Partisi Ruang Rapat
-10. Perbedaan Parameter STC Sound Transmission Class dan Decibel dB pada Partisi Geser
+10. Perbedaan Parameter STC Sound Transmission Class dan Decibel dB pada Partisi Geser [Terbit] (`/teknis/perbedaan-parameter-stc-dan-decibel-partisi-geser/`)
 11. Efek Coincidence Dip pada Panel Multiplek 12 mm dan Cara Mengatasinya dengan Sheet Foam Akustik
 12. Mengapa Rongga Udara Tanpa Insulasi Gagal Meredam Kebisingan Rapat Eksekutif
 13. Pengaruh Densitas Glasswool vs Rockwool terhadap Kerapatan Gelombang Suara Ruangan
@@ -176,6 +176,48 @@ Fokus: Mengakomodasi intensi pencarian komersial/transaksional lokal (contoh: *"
 #### Tier 3: Kawasan Pertumbuhan Nasional Strategis
 12. **IKN Nusantara / Balikpapan (`/lokasi/ikn-nusantara/`):** Proyek 7 Tower Hunian BIN & POLRI IKN. Fokus: Standardisasi gedung negara & TKDN. Status: [Aktif]
 13. **Denpasar / Badung Bali (`/lokasi/bali/`):** Pusat MICE, Hotel, Resort, dan Convention Center Internasional. Status: [Aktif]
+
+---
+
+## BAGIAN IV: Prioritas Batch 2 (Tujuh Draft, disetujui 2026-11-28)
+
+Tujuh topik ini ditambahkan ke antrean yang sudah ada, bukan menggantikan 40 topik
+backlog di atas. Alasannya, backlog lama masih sah dan belum pernah ditulis.
+Komposisi sengaja 4 blog dan 3 teknis.
+
+Catatan anti-kanibalisasi: `pireki.id` (domain induk) sudah memuat artikel
+"Memahami Nilai STC Partisi Geser", "Uji Kebisingan Partisi Geser",
+"Standar ISO 140-3 Partisi Geser", "Suara Bass Tembus Partisi",
+"Perawatan Partisi Geser", "Komponen Mekanik Partisi Geser Premium",
+"Kain vs HPL Partisi Kantor", "Pass Door Partisi Geser", dan
+"Standar Privasi Suara Akustik Ruang Sidang" (konteks pengadilan).
+Karena itu kandidat seperti karet neoprene, keausan roda bearing, coincidence dip,
+perbandingan HPL vs fabric, dan perawatan rel sengaja TIDAK dipakai di sini.
+Topik ruang sidang senat kampus tetap aman karena konteksnya institusi pendidikan,
+bukan pengadilan.
+
+| # | Tanggal rencana | Rubrik | Judul | Fokus pembeda |
+| ---: | --- | --- | --- | --- |
+| 1 | 2026-11-29 | teknis | Standar Ruang Sidang Senat Kampus yang Bebas Kebocoran Suara | Kriteria pengukuran dan serah terima ruang senat, bukan teori akustik umum |
+| 2 | 2026-11-30 | teknis | Panduan Menyusun RKS Partisi Akustik untuk Pejabat Pengadaan | Langkah praktis penyusunan dokumen pengadaan dan verifikasi klaim |
+| 3 | 2026-12-01 | teknis | Perhitungan Beban Gantungan Partisi pada Dak Beton dan Rangka Baja | Metode gantungan dak beton dibanding kuda-kuda baja |
+| 4 | 2026-12-02 | blog | Mengapa Aula Seminar Kampus Sebaiknya Bisa Dibagi Tiga Kelas dalam Lima Menit | Operasional pergantian fungsi ruang, bukan spesifikasi teknis |
+| 5 | 2026-12-03 | blog | Efisiensi Pergantian Susunan Ballroom untuk Dua Event di Hari yang Sama | Jam kerja staf banquet dan alur bongkar pasang |
+| 6 | 2026-12-04 | blog | Menekan Biaya Sewa Ruang Rapat dengan Zonasi Modular Tanpa Menambah Luas | Sudut anggaran per meter persegi dari sisi pengelola gedung |
+| 7 | 2026-12-05 | blog | Pertimbangan Akustik dan Aksesibilitas Saat Merenovasi Ruang Sidang Beroperasi | Renovasi gedung yang tetap beroperasi, jalur kursi roda, kerja malam |
+
+Status produksi:
+
+- [x] 1. Standar Ruang Sidang Senat Kampus yang Bebas Kebocoran Suara (teknis, kampus)
+- [x] 2. Panduan Menyusun RKS Partisi Akustik untuk Pejabat Pengadaan (teknis, instansi)
+- [x] 3. Perhitungan Beban Gantungan Partisi pada Dak Beton dan Rangka Baja (teknis, kantor)
+- [x] 4. Mengapa Aula Seminar Kampus Sebaiknya Bisa Dibagi Tiga Kelas dalam Lima Menit (blog, kampus)
+- [x] 5. Efisiensi Pergantian Susunan Ballroom untuk Dua Event di Hari yang Sama (blog, hotel)
+- [x] 6. Menekan Biaya Sewa Ruang Rapat dengan Zonasi Modular Tanpa Menambah Luas (blog, kantor)
+- [x] 7. Pertimbangan Akustik dan Aksesibilitas Saat Merenovasi Ruang Sidang Beroperasi (blog, instansi)
+
+Aturan tanggal: tanggal di tabel adalah tanggal rencana. Saat artikel benar-benar
+diterbitkan, `terbit.py` menimpa tanggalnya menjadi tanggal perintah dijalankan.
 
 ---
 

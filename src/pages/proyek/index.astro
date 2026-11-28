@@ -5,7 +5,7 @@ import CtaSection from '../../components/CtaSection.astro';
 import ProyekCard from '../../components/ProyekCard.astro';
 import { Building2 } from '@lucide/astro';
 
-const proyekArtikel = await getCollection('artikel', ({ data }) => data.label === 'proyek');
+const proyekArtikel = await getCollection('artikel', ({ data }) => data.label === 'proyek' && !data.draft);
 proyekArtikel.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const schemaBreadcrumb = {

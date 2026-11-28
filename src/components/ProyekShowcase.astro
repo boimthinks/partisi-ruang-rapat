@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { Building2, ArrowUpRight } from '@lucide/astro';
 import ProyekCard from './ProyekCard.astro';
 
-const projects = await getCollection('artikel', ({ data }) => data.label === 'proyek');
+const projects = await getCollection('artikel', ({ data }) => data.label === 'proyek' && !data.draft);
 projects.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 

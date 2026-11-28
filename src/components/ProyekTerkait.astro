@@ -23,7 +23,7 @@ const {
   limit,
 } = Astro.props;
 
-const allProyek = await getCollection('artikel', ({ data }) => data.label === 'proyek');
+const allProyek = await getCollection('artikel', ({ data }) => data.label === 'proyek' && !data.draft);
 
 let filteredProyek = allProyek.filter((item) => {
   if (aplikasi && item.data.aplikasi !== aplikasi) return false;
