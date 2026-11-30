@@ -8,7 +8,7 @@ tipe: "Sorepa Pro"
 image: "/img/panduan-menyusun-rks-partisi-akustik-pejabat-pengadaan.webp"
 lokasi: "Jakarta"
 author: "Tim Teknis Pireki"
-draft: true
+draft: false
 ---
 
 Dokumen RKS yang buruk jarang terlihat buruk di atas kertas. Kalimatnya panjang, pasalnya lengkap, dan formatnya rapi. Masalahnya baru muncul saat evaluasi penawaran, ketika panitia harus memilih antara dua penyedia dengan harga berbeda jauh dan keduanya mengaku memenuhi spesifikasi. Di titik itu, RKS yang tidak punya parameter terukur berubah menjadi perdebatan selera.
