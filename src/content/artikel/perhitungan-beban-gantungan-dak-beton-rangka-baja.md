@@ -8,7 +8,7 @@ tipe: "Sorepa Pro"
 image: "/img/perhitungan-beban-gantungan-dak-beton-rangka-baja.webp"
 lokasi: "Surabaya"
 author: "Tim Teknis Pireki"
-draft: true
+draft: false
 ---
 
 Partisi geser yang macet setelah dua tahun dipakai jarang disebabkan panelnya. Penyebab yang lebih sering kami temui adalah titik gantungan yang sejak awal tidak dihitung. Rel terpasang, panel berjalan mulus saat serah terima, lalu perlahan melendut dan membuat roda menanggung beban tidak seimbang.
