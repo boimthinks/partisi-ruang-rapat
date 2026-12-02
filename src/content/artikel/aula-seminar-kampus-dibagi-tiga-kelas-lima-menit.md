@@ -8,7 +8,7 @@ tipe: "Samowa Persection"
 image: "/img/aula-seminar-kampus-dibagi-tiga-kelas-lima-menit.webp"
 lokasi: "Yogyakarta"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Hampir setiap kampus punya satu aula besar yang dipakai tiga kali seminggu, sementara ruang kelas kecil di gedung sebelah penuh dari pagi sampai sore. Aula itu dibangun untuk wisuda dan seminar nasional, lalu menganggur di hari biasa. Nilainya besar, tetapi utilisasinya rendah.
