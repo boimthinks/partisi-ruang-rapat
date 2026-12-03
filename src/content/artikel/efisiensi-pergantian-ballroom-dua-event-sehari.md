@@ -1,14 +1,14 @@
 ---
 title: "Efisiensi Pergantian Susunan Ballroom untuk Dua Event Sehari"
 description: "Cara tim banquet hotel memangkas waktu pergantian susunan ballroom antar dua event di hari yang sama, dari jalur parkir panel sampai hitungan jam kerja."
-date: 2026-12-03
+date: 2026-12-04
 label: "blog"
 aplikasi: "hotel"
 tipe: "Sorepa Prima"
 image: "/img/efisiensi-pergantian-ballroom-dua-event-sehari.webp"
 lokasi: "Batam"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Menjual satu ballroom untuk dua event berbeda pada hari yang sama bukan soal harga sewa. Masalahnya ada di jeda dua jam di antara keduanya. Pukul tujuh sampai dua belas siang ada rapat tahunan perusahaan dengan susunan kelas, pukul dua siang ruang yang sama harus siap untuk resepsi atau pameran dengan ruang terbuka penuh.

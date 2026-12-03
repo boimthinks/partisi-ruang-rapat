@@ -226,3 +226,26 @@ diterbitkan, `terbit.py` menimpa tanggalnya menjadi tanggal perintah dijalankan.
 - **Tahap 2:** Pemetaan Entitas & Schema.org (Knowledge Graph Table).
 - **Tahap 3:** Outline Komprehensif E-E-A-T (Sains teknis / analisis biaya).
 - **Tahap 4:** Penulisan Final Manusiawi & GEO 2026 (Skill `penulis-ahli`).
+
+---
+
+## BAGIAN V: Prioritas Batch 3 (Empat Draft, 2026-12-04)
+
+Empat topik dipilih dari backlog yang belum pernah ditulis, dengan komposisi dua
+teknis dan dua blog. Anti-kanibalisasi tetap mengacu pada catatan Batch 2, sehingga
+topik yang sudah dimuat `pireki.id` (karet neoprene, uji kebisingan, perawatan rel,
+HPL vs fabric) tidak diambil. Semua draft memakai `draft: true`.
+
+| # | Tanggal rencana | Rubrik | Slug | Fokus pembeda |
+| ---: | --- | --- | --- | --- |
+| 1 | 2026-12-06 | teknis | `batas-toleransi-defleksi-balok-gantung-plafon` | Batas lendutan operasional rel gantung, cara ukur lapangan, tanda kegagalan |
+| 2 | 2026-12-07 | teknis | `kaca-akustik-ganda-modul-partisi-geser` | Susunan rongga dan massa kaca ganda pada modul bergerak, titik bocor rangka |
+| 3 | 2026-12-08 | blog | `checklist-sebelum-memesan-partisi-ruang-rapat` | Data awal yang wajib disiapkan sebelum penawaran, bukan teori akustik |
+| 4 | 2026-12-09 | blog | `pencahayaan-ruangan-partisi-geser` | Zonasi lampu terhadap jalur rel dan fungsi ruangan setelah dibagi |
+
+Status produksi:
+
+- [x] 1. Batas Toleransi Defleksi Balok Gantung Plafon (teknis, kantor, Jakarta)
+- [x] 2. Kaca Akustik Ganda pada Modul Partisi Geser (teknis, hotel, Batam)
+- [x] 3. Checklist Sebelum Memesan Partisi Ruang Rapat (blog, instansi, Yogyakarta)
+- [x] 4. Pencahayaan untuk Ruangan dengan Partisi Geser (blog, kantor, Bandung)
