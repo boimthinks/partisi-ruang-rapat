@@ -1,14 +1,14 @@
 ---
 title: "Zonasi Modular Tekan Biaya Sewa Kantor Tanpa Luas Baru"
 description: "Cara menghitung ulang biaya sewa kantor per meter persegi dan menekan pemborosan ruang rapat dengan zonasi modular tanpa memperluas gedung."
-date: 2026-12-04
+date: 2026-12-05
 label: "blog"
 aplikasi: "kantor"
 tipe: "Sorepa Prima"
 image: "/img/menekan-biaya-sewa-kantor-zonasi-modular.webp"
 lokasi: "Jakarta"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Di rapat anggaran tahunan, biaya sewa kantor biasanya jadi pos terbesar kedua setelah gaji. Angka yang dibicarakan adalah total sewa per tahun, jarang biaya per ruang rapat yang benar-benar terpakai. Padahal dari situlah pemborosan berasal.
