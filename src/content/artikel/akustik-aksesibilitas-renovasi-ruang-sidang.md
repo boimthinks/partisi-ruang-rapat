@@ -1,14 +1,14 @@
 ---
 title: "Akustik dan Aksesibilitas Saat Renovasi Ruang Sidang"
 description: "Panduan merenovasi ruang sidang yang tetap beroperasi: urutan pekerjaan per zona, pengendalian debu dan bising, serta aksesibilitas kursi roda."
-date: 2026-12-05
+date: 2026-12-06
 label: "blog"
 aplikasi: "instansi"
 tipe: "Sorepa Pro"
 image: "/img/akustik-aksesibilitas-renovasi-ruang-sidang.webp"
 lokasi: "Semarang"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Ruang sidang di gedung instansi hampir tidak pernah benar-benar kosong. Ada jadwal sidang yang sudah ditetapkan berbulan bulan sebelumnya, ada dokumen yang harus tetap diakses, dan ada layanan publik yang tidak boleh berhenti. Renovasi akustik karena itu tidak bisa diperlakukan seperti proyek gedung baru.
