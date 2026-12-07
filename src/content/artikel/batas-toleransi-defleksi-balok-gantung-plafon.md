@@ -1,14 +1,14 @@
 ---
 title: "Batas Toleransi Defleksi Balok Gantung Plafon"
 description: "Batas lendutan balok gantung yang masih layak untuk partisi geser, cara mengukurnya di lapangan, dan gejala awal defleksi yang sering terlewat."
-date: 2026-12-06
+date: 2026-12-07
 label: "teknis"
 aplikasi: "kantor"
 tipe: "Sorepa Pro"
 lokasi: "Jakarta"
 image: "/img/batas-toleransi-defleksi-balok-gantung-plafon.webp"
 author: "Tim Teknis Pireki"
-draft: true
+draft: false
 ---
 
 Balok gantung yang melendut tidak langsung membuat partisi macet. Gejalanya muncul bertahap, dan sering baru terasa setelah panel mulai berat ditarik atau setelah celah di atas panel terlihat tidak rata. Pada tahap itu, memperbaiki balok jauh lebih mahal daripada memeriksanya sejak awal.
