@@ -1,14 +1,14 @@
 ---
 title: "Kaca Akustik Ganda pada Modul Partisi Geser"
 description: "Cara memasang kaca akustik ganda pada modul partisi geser, dari lebar rongga udara, jenis kaca, sampai titik bocor suara di sekitar rangka modul."
-date: 2026-12-07
+date: 2026-12-08
 label: "teknis"
 aplikasi: "hotel"
 tipe: "Sorepa Prima"
 lokasi: "Batam"
 image: "/img/kaca-akustik-ganda-modul-partisi-geser.webp"
 author: "Tim Teknis Pireki"
-draft: true
+draft: false
 ---
 
 Pemilik hotel sering meminta satu hal yang tampak sederhana, yaitu partisi yang tetap memperlihatkan ruangan di baliknya tetapi tidak meneruskan suara. Permintaan ini masuk akal untuk function room yang dipakai bersamaan, karena tim di luar perlu melihat kesiapan acara tanpa membuka pintu.
