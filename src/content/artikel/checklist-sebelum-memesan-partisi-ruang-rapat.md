@@ -1,14 +1,14 @@
 ---
 title: "Checklist Sebelum Memesan Partisi Ruang Rapat"
 description: "Daftar periksa sebelum memesan partisi ruang rapat, dari ukuran bukaan dan arah parkir panel sampai kesiapan listrik serta akses material."
-date: 2026-12-08
+date: 2026-12-09
 label: "blog"
 aplikasi: "instansi"
 tipe: "Sorepa Pro"
 lokasi: "Yogyakarta"
 image: "/img/checklist-sebelum-memesan-partisi-ruang-rapat.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Pesanan partisi ruang rapat yang berakhir dengan penyesuaian di lapangan hampir selalu berawal dari satu hal, yaitu data awal yang kurang lengkap. Ukuran bukaan diambil dari gambar lama, arah parkir panel tidak dipikirkan, atau titik listrik baru diketahui setelah rangka datang.

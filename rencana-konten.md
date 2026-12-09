@@ -249,3 +249,25 @@ Status produksi:
 - [x] 2. Kaca Akustik Ganda pada Modul Partisi Geser (teknis, hotel, Batam)
 - [x] 3. Checklist Sebelum Memesan Partisi Ruang Rapat (blog, instansi, Yogyakarta)
 - [x] 4. Pencahayaan untuk Ruangan dengan Partisi Geser (blog, kantor, Bandung)
+
+---
+
+## BAGIAN VI: Prioritas Batch 4 (Tiga Draft, 2026-12-09)
+
+Tiga topik blog dari backlog yang belum ditulis, masing-masing mewakili klaster
+berbeda: estetika interior kantor, akustik dua acara bersamaan di hotel, dan
+operasional pintu lipat. Anti-kanibalisasi mengacu pada catatan Batch 2 dan
+Batch 3, sehingga topik yang sudah dimuat `pireki.id` maupun artikel yang sudah
+terbit di situs ini tidak diambil. Semua draft memakai `draft: true`.
+
+| # | Tanggal rencana | Rubrik | Slug | Fokus pembeda |
+| ---: | --- | --- | --- | --- |
+| 1 | 2026-12-10 | blog | `warna-partisi-ruang-rapat-dan-furnitur` | Warna panel sebagai bidang dominan ruang, bukan tips dekorasi umum |
+| 2 | 2026-12-11 | blog | `suara-musik-bocor-antar-dua-acara-hotel` | Kebocoran bass antar dua acara bersamaan, bukan kecepatan pergantian |
+| 3 | 2026-12-12 | blog | `kesalahan-menarik-pintu-lipat-dan-pencegahannya` | Disiplin operasional engsel dan grendel, bukan spesifikasi material |
+
+Status produksi:
+
+- [x] 1. Panduan Memadukan Warna Partisi dengan Furnitur Rapat (blog, kantor, Jakarta)
+- [x] 2. Mencegah Suara Musik Bocor Antar Dua Acara di Hotel (blog, hotel, Batam)
+- [x] 3. Kesalahan Saat Menarik Pintu Lipat dan Cara Mencegahnya (blog, instansi, Palembang)

@@ -8,7 +8,7 @@ tipe: "Samowa Persection"
 lokasi: "Bandung"
 image: "/img/pencahayaan-ruangan-partisi-geser.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Partisi geser mengubah jumlah ruangan tanpa mengubah jumlah lampu. Saat ruangan masih terbuka, satu aula diterangi satu set lampu. Setelah dibagi dua, masing-masing ruangan harus tetap punya cahaya merata, tanpa bayangan aneh di sisi panel.
