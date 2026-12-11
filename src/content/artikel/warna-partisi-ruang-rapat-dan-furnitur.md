@@ -1,14 +1,14 @@
 ---
 title: "Panduan Memadukan Warna Partisi dengan Furnitur Rapat"
 description: "Cara memilih warna panel partisi ruang rapat agar serasi dengan furnitur, karpet, dan layar, tanpa membuat ruangan terasa sempit saat tertutup."
-date: 2026-12-10
+date: 2026-12-11
 label: "blog"
 aplikasi: "kantor"
 tipe: "Sorepa Pro"
 lokasi: "Jakarta"
 image: "/img/warna-partisi-ruang-rapat-dan-furnitur.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Warna panel biasanya diputuskan paling akhir, setelah ukuran bukaan, tipe rel, dan anggaran disepakati. Padahal saat partisi tertutup, panel menutupi hampir seluruh bidang dinding. Warna itulah yang dilihat peserta rapat selama satu jam penuh.
