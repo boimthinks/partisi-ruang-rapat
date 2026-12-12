@@ -1,14 +1,14 @@
 ---
 title: "Mencegah Suara Musik Bocor Antar Dua Acara di Hotel"
 description: "Cara membagi ballroom agar musik dua acara bersamaan tidak saling bocor, dari pemilihan panel, titik sambungan, sampai jeda antar sesi."
-date: 2026-12-11
+date: 2026-12-12
 label: "blog"
 aplikasi: "hotel"
 tipe: "Sorepa Prima"
 lokasi: "Batam"
 image: "/img/suara-musik-bocor-antar-dua-acara-hotel.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Sabtu malam di hotel bintang empat sering berarti dua resepsi berjalan bersamaan. Satu di sisi kiri ballroom, satu di sisi kanan, dengan partisi sebagai pemisah. Musik dari kedua panggung menyala pada jam yang hampir sama.

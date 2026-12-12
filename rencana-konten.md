@@ -271,3 +271,21 @@ Status produksi:
 - [x] 1. Panduan Memadukan Warna Partisi dengan Furnitur Rapat (blog, kantor, Jakarta)
 - [x] 2. Mencegah Suara Musik Bocor Antar Dua Acara di Hotel (blog, hotel, Batam)
 - [x] 3. Kesalahan Saat Menarik Pintu Lipat dan Cara Mencegahnya (blog, instansi, Palembang)
+
+---
+
+## BATCH DRAFT DESEMBER 2026 (Kluster F dan Kluster E)
+
+Fokus: perawatan aset, kebersihan finishing, dan pengaruh operasional ruangan.
+Semua draft memakai `draft: true` tanpa gambar hero di `public/img/`.
+
+| Tanggal | Slug | Label | Aplikasi | Tipe |
+| --- | --- | --- | --- | --- |
+| 2026-12-16 | `merawat-roda-bearing-rel-gantung-partisi-ringan` | blog | kantor | Sorepa Pro |
+| 2026-12-17 | `membersihkan-noda-partisi-hpl-kain-akustik` | blog | hotel | Sorepa Prima |
+| 2026-12-18 | `pengaruh-suhu-ac-ketahanan-rangka-partisi` | blog | kantor | Sorepa Pro |
+| 2026-12-19 | `pemeriksaan-tuas-mekanik-partisi-sebelum-agenda-besar` | teknis | instansi | Sorepa Pro |
+| 2026-12-20 | `papan-tulis-magnetik-panel-partisi-ruang-rapat` | blog | kantor | Samowa Persection |
+
+Prompt gambar kelima draft tercatat di `_workflow/inbox-gambar/ANTREAN.md` dengan
+placeholder `##nilamsariwati##` sesuai konfigurasi project.
