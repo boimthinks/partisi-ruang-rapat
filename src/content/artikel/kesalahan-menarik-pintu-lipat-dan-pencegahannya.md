@@ -1,14 +1,14 @@
 ---
 title: "Kesalahan Saat Menarik Pintu Lipat dan Cara Mencegahnya"
 description: "Panduan operasional pintu lipat akustik, dari cara memegang daun, urutan melipat, sampai pemeriksaan engsel yang sering rusak karena kebiasaan staf."
-date: 2026-12-12
+date: 2026-12-14
 label: "blog"
 aplikasi: "instansi"
 tipe: "Samowa Lipat"
 lokasi: "Palembang"
 image: "/img/kesalahan-menarik-pintu-lipat-dan-pencegahannya.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Pintu lipat akustik jarang rusak karena materialnya lemah. Kerusakan lebih sering muncul setelah setahun dipakai, ketika engsel mulai longgar dan daun tidak lagi bertemu rapat. Penyebabnya biasa: cara menarik yang salah, dilakukan berulang oleh orang berbeda setiap hari.
