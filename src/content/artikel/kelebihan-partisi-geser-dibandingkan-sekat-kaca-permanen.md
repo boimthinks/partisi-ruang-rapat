@@ -1,14 +1,14 @@
 ---
 title: "Kelebihan Partisi Geser Dibandingkan Sekat Kaca Permanen"
 description: "Perbandingan partisi geser dengan sekat kaca permanen dari sisi fleksibilitas denah, redam suara, dan biaya perubahan tata ruang kantor."
-date: 2026-12-13
+date: 2026-12-16
 label: "blog"
 aplikasi: "kantor"
 tipe: "Sorepa Pro"
 lokasi: "Jakarta"
 image: "/img/kelebihan-partisi-geser-dibandingkan-sekat-kaca-permanen.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Sekat kaca permanen sering jadi pilihan pertama saat ruang rapat kantor direnovasi. Tampilannya bersih, cahaya masuk, dan urusan perawatan terlihat sederhana. Masalah biasanya muncul setahun kemudian, ketika jumlah peserta rapat berubah dan satu ruangan harus dipakai untuk dua agenda berbeda pada jam yang sama.
