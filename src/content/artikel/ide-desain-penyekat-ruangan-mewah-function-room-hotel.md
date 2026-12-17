@@ -1,14 +1,14 @@
 ---
 title: "Ide Desain Penyekat Ruangan Mewah untuk Function Room Hotel"
 description: "Ide desain penyekat ruangan mewah untuk function room hotel, dari proporsi panel, finishing kain akustik, sampai titik lampu di jalur rel."
-date: 2026-12-14
+date: 2026-12-17
 label: "blog"
 aplikasi: "hotel"
 tipe: "Sorepa Prima"
 lokasi: "Batam"
 image: "/img/ide-desain-penyekat-ruangan-mewah-function-room-hotel.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Function room hotel yang terlihat mahal biasanya bukan yang lampunya paling banyak. Kesan itu datang dari bidang besar yang rapi, sambungan yang tidak menonjol, dan ruangan yang tetap proporsional saat dibagi dua. Penyekat ruangan memegang peran besar di tiga hal itu.
