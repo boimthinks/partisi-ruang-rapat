@@ -55,11 +55,14 @@ const schemaArticle = {
   "datePublished": entry.data.date.toISOString(),
   "author": {
     "@type": "Organization",
+    "@id": `https://partisiruangrapat.web.id/#tim-redaksi`,
     "name": entry.data.author || "Tim Redaksi Pireki",
-    "url": "https://partisiruangrapat.web.id/"
+    "url": "https://partisiruangrapat.web.id/",
+    "parentOrganization": { "@id": "https://partisiruangrapat.web.id/#organization" }
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://partisiruangrapat.web.id/#organization",
     "name": "CV Pireki Asia",
     "url": "https://partisiruangrapat.web.id/"
   },

@@ -231,6 +231,18 @@
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+/* Gambar dalam konten markdown tidak membawa atribut width/height.
+   aspect-ratio menahan ruang sebelum gambar termuat supaya tata letak
+   tidak bergeser (CLS) dan agen menemukan posisi elemen secara stabil. */
+.article-content img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  margin: 1.75rem 0;
+}
+
 .article-content th {
   background: rgba(255, 255, 255, 0.05);
   color: var(--accent-cyan);
