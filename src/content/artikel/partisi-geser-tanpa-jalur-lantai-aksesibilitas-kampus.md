@@ -1,14 +1,14 @@
 ---
 title: "Partisi Geser Tanpa Jalur Lantai untuk Aksesibilitas Kampus"
 description: "Alasan partisi geser tanpa jalur lantai lebih ramah kursi roda di kampus, lengkap dengan syarat struktur plafon dan pemeriksaan sebelum pasang."
-date: 2026-12-15
+date: 2026-12-20
 label: "blog"
 aplikasi: "kampus"
 tipe: "Samowa Persection"
 lokasi: "Makassar"
 image: "/img/partisi-geser-tanpa-jalur-lantai-aksesibilitas-kampus.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Satu ambang setinggi dua sentimeter tidak terasa bagi orang yang berjalan. Bagi pengguna kursi roda, ambang itu cukup untuk menghentikan laju dan memaksa seseorang mendorong dari belakang. Di gedung kampus, ambang seperti ini sering muncul tanpa disadari, yaitu rel partisi yang ditanam di lantai.
