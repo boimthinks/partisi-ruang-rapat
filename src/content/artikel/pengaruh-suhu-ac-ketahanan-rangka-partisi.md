@@ -47,6 +47,13 @@ Tanda awal perekat mulai menyerah adalah tepi finishing yang terasa tidak rata s
 
 Untuk panel dengan kain akustik, bagian tepi yang terangkat lebih sulit diperbaiki. Kain yang sudah lepas dari perekat tidak bisa ditempel kembali tanpa terlihat bekas.
 
+| Komponen | Reaksi terhadap suhu dan kelembapan | Tanda penurunan | Tindakan |
+|---|---|---|---|
+| Rangka logam | Menyusut saat dingin dan memuai saat hangat, perubahannya kecil tetapi konsisten | Sambungan antara rangka dan panel lama-lama longgar | Periksa sambungan secara berkala dan jaga suhu ruangan tetap stabil |
+| Kayu rekayasa | Lebih bereaksi terhadap kelembapan daripada suhu | Bagian sambungan bekerja dan mulai membuka | Jaga kelembapan ruangan tetap terkendali |
+| Seal karet | Elastisitasnya menurun saat suhu rendah berlangsung lama | Seal mengeras, tidak menutup celah, suara lebih mudah terdengar, tuas terasa berat | Tekan untuk memeriksa elastisitas dan beri pelumas berbahan silikon tipis |
+| Perekat tepi finishing | Menjadi lebih kaku saat dingin lalu mengeras setelah siklus berulang | Tepi finishing terasa tidak rata dan mulai terangkat | Periksa setelah musim hujan atau pekerjaan pembersihan besar |
+
 ## Pengaruh ke akustik, bukan hanya ke tampilan
 
 Perubahan kecil pada seal dan sambungan berdampak besar pada performa akustik. Suara merambat lewat celah sekecil beberapa milimeter.
@@ -94,3 +101,25 @@ Suhu ruangan bukan hal yang biasanya dibahas saat memilih partisi, tetapi menent
 Yang perlu diingat pengelola gedung: performa akustik partisi bukan kondisi tetap. Ia menurun seiring waktu, dan penurunan itu bisa diperlambat dengan pengelolaan ruangan yang tepat. Detail teknis material peredam ada di [mengapa rockwool densitas 80 kg per meter kubik redam suara 60 dB](/teknis/material-akustik-60db/).
 
 Kalau Anda mengelola gedung dengan partisi movable wall dan ingin memeriksa kondisi seal serta rangka, tim Pireki bisa melakukan pemeriksaan terjadwal. Hubungi WhatsApp 0823-7673-7701 untuk konsultasi. Simulasi biaya penggantian panel ada di halaman [harga](/harga/).
+
+## Pertanyaan yang Sering Diajukan Seputar Pengaruh Suhu AC pada Ketahanan Rangka Partisi
+
+### Apakah suhu AC yang dingin merusak partisi ruang rapat?
+
+Masalah utamanya bukan suhu dingin itu sendiri, melainkan siklus pendinginan dan pemanasan. Saat AC dinyalakan dan dimatikan, komponen memuai lalu menyusut. Sambungan yang bergerak sedikit setiap siklus lama-lama menjadi longgar, terutama sambungan antara rangka dan panel serta sambungan tepi finishing.
+
+### Bagian mana yang paling cepat menua?
+
+Seal karet di tepi panel. Elastisitasnya menurun saat suhu rendah berlangsung lama, sehingga seal mengeras dan tidak lagi menekan lantai serta rel dengan baik. Akibatnya performa akustik turun dan panel bisa terasa lebih berat saat dikunci.
+
+### Bagaimana memeriksa seal tanpa membongkar panel?
+
+Tekan permukaan seal di beberapa titik. Seal yang masih elastis akan kembali ke bentuk semula, sedangkan seal yang sudah mengeras akan tetap cekung. Periksa juga tepi finishing dengan ujung jari dan dengarkan suara saat panel digeser. Untuk performa akustik, minta dua orang berbicara dengan suara normal di dua sisi panel yang tertutup.
+
+### Apakah AC sebaiknya dimatikan saat akhir pekan?
+
+Untuk gedung di kota dengan kelembapan tinggi, pengaturan AC yang dimatikan total sebaiknya diganti dengan suhu yang lebih tinggi. Cara ini menjaga kelembapan tetap terkendali dan mengurangi risiko kondensasi yang bisa merembes ke sambungan tepi atau diserap kain akustik.
+
+### Kapan panel partisi perlu diganti?
+
+Panel perlu diganti kalau seal sudah tidak bisa kembali elastis, tepi finishing sudah terangkat di beberapa sisi, atau performa akustik menurun drastis meski semua bagian sudah disetel. Untuk kerusakan di satu panel, penggantian biasanya bisa dilakukan per daun tanpa membongkar seluruh rangkaian.

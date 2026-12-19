@@ -51,6 +51,12 @@ Untuk noda cair, jangan langsung menyemprot. Ambil cairan dari permukaan dengan 
 
 Untuk noda minyak atau kopi yang sudah mengering, cairan pembersih berbasis busa lebih aman daripada cairan yang meresap. Aplikasikan busa tipis, tunggu sebentar, lalu angkat dengan kain bersih.
 
+| Jenis permukaan | Pembersih yang aman | Cara mengaplikasikan | Yang perlu dihindari |
+|---|---|---|---|
+| HPL | Kain microfiber lembap, air sabun lembut, alkohol sedikit untuk noda membandel | Lap noda ringan, bilas sisa sabun dengan kain bersih, segera lap alkohol hingga kering | Sikat keras, spons kawat, dan alkohol yang dibiarkan terlalu lama |
+| Kain akustik | Penyedot debu dengan sikat lembut, kain sedikit lembap, pembersih berbasis busa untuk noda mengering | Sedot debu, tekan cairan dari luar ke arah tengah noda, keringkan dengan kain kering | Menyemprot langsung, menggosok dengan kain kering, dan memakai air dalam jumlah banyak |
+| Panel bermotif atau laminasi tipis | Pembersih ringan yang sudah diuji di bagian tersembunyi | Uji dahulu di balik panel atau dekat tepi bawah, lalu aplikasikan sedikit demi sedikit | Cairan yang masuk ke sambungan tepi dan gesekan yang membuat lapisan tergores |
+
 ## Noda yang paling sering muncul di ballroom
 
 Di ballroom hotel, noda yang paling sering muncul berasal dari makanan dan minuman: kuah, saus, kopi, dan minuman berwarna. Noda ini paling berbahaya kalau dibiarkan sampai kering.
@@ -100,3 +106,25 @@ Membersihkan panel partisi bukan pekerjaan yang rumit, asalkan bahan dan caranya
 Panel yang dirawat dengan prosedur sederhana bisa tetap rapi bertahun-tahun. Panel yang dibersihkan dengan cara yang salah bisa rusak permanen dalam satu kali penanganan.
 
 Kalau gedung Anda memiliki partisi movable wall dengan kombinasi HPL dan kain akustik, tim Pireki bisa memberikan panduan perawatan sesuai finishing yang dipasang. Hubungi WhatsApp 0823-7673-7701 untuk konsultasi. Simulasi biaya penggantian panel dan perawatan ada di halaman [harga](/harga/).
+
+## Pertanyaan yang Sering Diajukan Seputar Membersihkan Noda Partisi HPL dan Kain Akustik
+
+### Bolehkah memakai pembersih serbaguna untuk semua panel?
+
+Sebaiknya tidak. Pembersih serbaguna umumnya bersifat basa atau mengandung pelarut. Pada HPL, pelarut kuat bisa menghilangkan kilap dan meninggalkan bekas putih. Pada kain akustik, cairan yang meresap membawa noda lebih dalam dan membuat serat mengeras. Pada panel bermotif, cairan bisa masuk ke sambungan tepi dan merusak perekat.
+
+### Bagaimana membersihkan noda minyak pada permukaan HPL?
+
+Pakai air sabun lembut, lalu bilas dengan kain bersih. Jangan meninggalkan sisa sabun karena lapisan sabun yang kering menarik debu. Untuk noda seperti tinta spidol, gunakan alkohol dalam jumlah kecil pada kain dan segera lap dengan kain bersih agar permukaan tidak kusam.
+
+### Bagaimana menangani noda cair pada kain akustik?
+
+Jangan menyemprot langsung ke kain. Ambil cairan dengan kain bersih yang sedikit lembap, tekan dari luar noda ke arah tengah agar tidak melebar, lalu keringkan dengan kain kering. Untuk noda minyak atau kopi yang sudah mengering, gunakan pembersih berbasis busa tipis, tunggu sebentar, lalu angkat dengan kain bersih.
+
+### Kerusakan seperti apa yang tidak bisa diperbaiki dengan pembersihan?
+
+HPL yang tergores dalam harus diganti panelnya karena goresan menembus lapisan dekoratif. Kain akustik yang sudah menyerap cairan berwarna biasanya tidak bisa kembali ke warna aslinya. Panel yang tepinya terkelupas karena cairan masuk ke sambungan juga tidak bisa ditambal tanpa terlihat.
+
+### Bagaimana mencegah kerusakan saat staf membersihkan panel?
+
+Susun prosedur tertulis yang memuat bahan yang boleh dipakai, cara mengaplikasikan, dan siapa yang boleh menangani noda berat. Sediakan pembersih khusus panel dengan kain microfiber terpisah untuk setiap jenis permukaan, lalu beri label pada panel atau tempat penyimpanan agar staf baru tidak memakai pembersih yang sama untuk HPL dan kain akustik.
