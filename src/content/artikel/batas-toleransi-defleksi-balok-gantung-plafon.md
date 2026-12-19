@@ -31,6 +31,14 @@ Namun angka itu adalah batas struktur, bukan batas operasional partisi. Untuk re
 
 Selisih ini penting. Balok bisa dinyatakan aman secara struktur tetapi sudah mengganggu operasional partisi. Karena itu, perencanaan balok untuk rel gantung sebaiknya memakai batas operasional, bukan hanya batas struktur.
 
+| Parameter | Batas atau tanda | Catatan |
+|---|---|---|
+| Batas struktur | Tidak lebih dari 1/360 panjang bentang | Untuk bentang 6 meter, sekitar 16 milimeter |
+| Batas operasional rel gantung | 2 sampai 5 milimeter sepanjang jalur rel | Tergantung jenis trolley dan berat panel |
+| Tanda gagal | Panel sulit ditarik satu arah tetapi ringan arah sebaliknya | Rel tidak lagi sejajar |
+| Tanda gagal | Celah di atas panel tidak rata saat dikunci | Rubber seal tidak menutup celah karena rel turun |
+| Tanda gagal | Bunyi berderit saat panel melewati tengah jalur | Trolley bergesekan pada rel yang berubah ketinggian |
+
 ## Cara mengukur lendutan di lapangan
 
 Pengukuran tidak harus menunggu gedung selesai.
@@ -96,3 +104,17 @@ Periksa celah di atas panel saat terkunci. Gunakan lampu dari sisi dalam ruangan
 Simpan hasil pengukuran sebagai dokumen serah terima. Data ini berguna saat pemeriksaan berkala, karena lendutan tambahan bisa dibandingkan dengan angka awal.
 
 Untuk memahami bagaimana beban disalurkan ke struktur atas, lihat pembahasan sistem rel gantung. Perencanaan balok, jarak gantungan, dan batas lendutan sebaiknya dibahas bersama sejak tahap gambar, karena perbaikan setelah plafon tertutup selalu menuntut pembongkaran.
+
+## Pertanyaan yang sering muncul
+
+### Berapa batas lendutan balok gantung untuk rel partisi?
+Patokan struktur umumnya lendutan tidak lebih dari 1/360 panjang bentang, atau sekitar 16 milimeter untuk bentang 6 meter. Untuk rel gantung, batas operasional yang lebih ketat biasanya 2 sampai 5 milimeter sepanjang jalur rel, tergantung jenis trolley dan berat panel.
+
+### Bagaimana cara mengukur lendutan di lapangan?
+Tarik benang nilon dari ujung ke ujung di bawah balok, lalu ukur jarak benang ke permukaan bawah balok di beberapa titik. Selisih terbesar adalah lendutan yang terjadi. Pengukuran sebaiknya dilakukan sebelum panel digantung dan setelah seluruh panel terpasang.
+
+### Apa tanda lendutan sudah dianggap gagal?
+Panel sulit ditarik pada satu arah tetapi ringan pada arah sebaliknya, celah di atas panel tidak rata saat dikunci, dan bunyi berderit saat panel melewati bagian tengah jalur. Kalau salah satu tanda muncul, lakukan pengukuran ulang.
+
+### Apa tindakan perbaikan yang tersedia?
+Kalau lendutan berasal dari profil yang terlalu kecil, pilihannya menambah balok di tengah bentang, memperkuat dengan pelat, atau mengganti profil. Kalau dari gantungan yang terlalu jarang, tambah titik gantungan. Kalau dari tumpuan yang turun, perbaikan harus dimulai dari tumpuan.

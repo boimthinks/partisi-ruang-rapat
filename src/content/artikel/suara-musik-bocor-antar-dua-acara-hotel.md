@@ -33,6 +33,13 @@ Bagian atas panel adalah titik kedua. Rel gantung menempel di plafon, dan rongga
 
 Bagian bawah panel adalah titik ketiga, khususnya pada partisi yang memakai rel lantai atau parit. Bagian bawah yang tidak tertutup rapat meneruskan bass langsung ke lantai. Sistem tanpa rel lantai dengan mechanical jack yang menekan karet seal ke lantai menutup jalur ini dengan lebih baik.
 
+| Titik bocor | Penyebab | Penanganan |
+|---|---|---|
+| Sambungan antar daun | Celah selebar 2 milimeter cukup meneruskan musik | Profil penutup harus menekan rata, periksa tiap sambungan |
+| Bagian atas panel | Suara naik lewat rongga plafon lalu turun di ruangan sebelah | Rel gantung menempel plafon, rongga di atas plafon perlu diperhatikan |
+| Bagian bawah panel | Rel lantai atau parit yang tidak tertutup rapat | Mechanical jack menekan karet seal ke lantai |
+| Arah panggung dan speaker | Speaker menghadap panel, subwoofer menempel partisi | Arahkan panggung menjauhi partisi, miringkan speaker ke tengah ruangan |
+
 ## Memilih panel untuk acara dengan musik
 
 Ballroom yang rutin dipakai untuk resepsi sebaiknya memakai panel dengan peredaman tinggi.
@@ -74,3 +81,17 @@ Latih tim banquet untuk memeriksa urutan penguncian sebelum ruangan diserahkan k
 Contoh penerapan pada ballroom hotel bisa dilihat di [Sorepa Prima di Hotel Ayola Signature Batam](/proyek/sorepa-prima-hotel-ayola-signature-batam/). Untuk melihat pilihan sistem penyekat, buka halaman [layanan movable wall untuk ballroom hotel](/hotel/).
 
 Dua acara dalam satu malam tetap bisa berjalan nyaman asalkan panel, sambungan, dan tata letak panggung direncanakan bersama. Peredaman suara yang baik dimulai dari pemilihan tipe yang tepat, lalu dijaga lewat kebiasaan operasional staf setiap hari.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa musik lebih sulit ditahan daripada suara rapat?
+Musik membawa bass dan drum pada frekuensi rendah, sekitar 60 sampai 250 hertz. Gelombang pada rentang itu lebih mudah membuat panel bergetar, sehingga suara tetap lolos meskipun sambungan rapat.
+
+### Di titik mana kebocoran suara paling sering ditemukan?
+Sambungan antar daun, bagian atas panel di rongga plafon, dan bagian bawah panel terutama pada partisi yang memakai rel lantai atau parit. Ketiganya perlu diperiksa sebelum acara.
+
+### Bagaimana mengurangi kebocoran dari arah panggung?
+Arahkan panggung menjauhi sisi partisi, miringkan sudut speaker ke tengah ruangan, dan jangan meletakkan subwoofer menempel partisi. Meja tamu juga sebaiknya tidak ditempatkan terlalu rapat ke panel.
+
+### Apa tugas staf banquet mencegah kebocoran?
+Staf banquet perlu memeriksa urutan penguncian sebelum ruangan diserahkan. Tuas pengunci di setiap daun harus ditekan sampai karet seal menekan lantai, karena satu daun yang terlewat akan meneruskan bass sepanjang acara.

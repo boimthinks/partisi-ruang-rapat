@@ -75,3 +75,17 @@ Periksa kekuatan struktur dak beton di atas plafon bersama tim teknisi gedung un
 Tentukan lokasi ruang parkir panel atau stacking pocket di salah satu sudut ruangan agar tidak menghalangi jalur evakuasi darurat atau pintu keluar utama.
 
 Konsultasikan kebutuhan layout denah dan dapatkan estimasi rab partisi resmi langsung dari pabrik manufaktur CV Pireki Asia. Tim spesialis partisi ruang rapat jakarta dan seluruh cabang perwakilan kota besar kami siap melakukan survei lokasi dan pengukuran teknis gratis untuk proyek gedung kantor Anda melalui kontak WhatsApp 0823-7673-7701.
+
+## Pertanyaan yang sering muncul
+
+### Berapa penghematan luas dari denah modular?
+Pada simulasi, denah konvensional membutuhkan 100 meter persegi area rapat, sedangkan denah modular hanya 60 meter persegi, sehingga hemat 40 meter persegi atau 40 persen. Dengan tarif sewa Rp250.000 per m² per bulan, beban sewa turun dari Rp25.000.000 menjadi Rp15.000.000 per bulan, atau hemat Rp120.000.000 per tahun.
+
+### Apakah partisi geser tetap menjaga privasi rapat?
+Sorepa Pro memakai Rockwool densitas 80 kg/m³ dan mechanical jack device yang menekan bantalan karet neoprene ke rel plafon dan lantai. Celah udara mikro tertutup rapat sehingga percakapan rahasia tidak terdengar ke luar.
+
+### Apakah lantai kantor perlu dibobok untuk rel?
+Tidak. Sistem rel gantung menopang seluruh beban panel di rel aluminium heavy duty di atas rangka plafon, sehingga lantai tetap rata dan bersih tanpa parit rel.
+
+### Tipe mana yang cocok untuk ruang rapat direksi dan ruang pelatihan?
+Untuk ruang rapat direksi, konferensi video eksekutif, dan bilik mediasi, gunakan partisi geser movable wall persection dengan pengunci mekanis. Untuk ruang pelatihan harian, ruang kelas internal, atau diskusi tim kreatif, gunakan Samowa Lipat yang lebih ekonomis dan cepat dibuka tutup.

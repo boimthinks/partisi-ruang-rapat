@@ -82,3 +82,17 @@ Sebelum meminta surat penawaran harga resmi dari produsen partisi, siapkan data 
 5. Target waktu operasional: Jadwalkan pemesanan minimal 3 hingga 4 pekan sebelum ruangan digunakan karena proses fabrikasi kustom memerlukan ketelitian tinggi.
 
 Jika Anda merencanakan pengadaan partisi ruang rapat kantor di berbagai kota Indonesia, hubungi tim konsultan teknis CV Pireki Asia melalui hotline WhatsApp resmi untuk mendapatkan survei lokasi, gambar denah kerja, dan perhitungan simulasi RAB yang transparan sesuai kebutuhan gedung Anda.
+
+## Pertanyaan yang sering muncul
+
+### Bagaimana cara menghitung luas bidang partisi?
+Luas dihitung dari lebar bukaan dikali tinggi ruangan, dari lantai hingga batas rel gantung. Contoh ruangan dengan lebar bukaan 6 meter dan tinggi 3 meter memiliki luas 18 meter persegi.
+
+### Berapa estimasi biaya untuk ruang rapat 6 kali 3 meter?
+Untuk tipe Samowa Lipat, estimasi daun 18 m² x Rp1.758.000 = Rp31.644.000. Dengan biaya instalasi teknisi sekitar 10 sampai 15 persen, perkiraan total anggaran sekitar Rp35.000.000 sampai Rp38.000.000. Untuk Sorepa Pro, estimasi total pengadaan berkisar Rp50.000.000 sampai Rp75.000.000 tergantung finishing.
+
+### Pos biaya apa yang sering luput dari RAB?
+Pekerjaan balok gantungan baja di atas plafon, penyesuaian jalur plafon dan baffle peredam di rongga plafon, serta biaya ekspedisi pengiriman dan akomodasi teknisi luar kota. Partisi kedap suara bisa berbobot 35 sampai 50 kilogram per meter persegi.
+
+### Berapa lama waktu pemesanan sebelum ruangan digunakan?
+Jadwalkan pemesanan minimal 3 sampai 4 pekan sebelum ruangan digunakan karena proses fabrikasi kustom memerlukan ketelitian tinggi.

@@ -23,6 +23,12 @@ Grendel tanam di tepi daun juga rawan. Grendel ini menahan daun agar tidak berge
 
 Roda di rel atas adalah bagian ketiga yang sering bermasalah. Roda yang berdebu atau kehilangan pelumasan membuat pintu berat, dan pengguna cenderung menarik lebih kuat. Tarikan kuat itulah yang mempercepat kerusakan engsel.
 
+| Bagian | Masalah yang sering terjadi | Pencegahan |
+|---|---|---|
+| Engsel kupu-kupu | Longgar karena daun ditarik dari sisi yang salah | Tarik dari pegangan, dorong sisa daun dari tepi |
+| Grendel tanam | Batang bengkok saat dipaksa masuk | Pastikan daun rapat baru geser grendel |
+| Roda rel atas | Berdebu dan kehilangan pelumasan, pintu berat | Bersihkan dua kali setahun, beri pelumas tipis sesuai anjuran pabrikan |
+
 ## Menarik dari daun, bukan dari pegangan
 
 Kesalahan paling sering terjadi adalah menarik daun dari sisi luarnya, bukan dari pegangan yang disediakan.
@@ -84,3 +90,17 @@ Setahun sekali, mintalah teknisi memeriksa roda, rel, dan kerapatan sambungan. U
 Contoh penerapan pintu lipat pada ruang rapat instansi bisa dilihat di [Samowa Lipat di Kantor Pertamina Rokan Hilir Riau](/proyek/samowa-lipat-kantor-pertamina-rokan-hilir-riau/). Untuk gambaran anggaran penggantian atau penambahan unit, buka halaman [simulasi biaya partisi ruang rapat](/harga/).
 
 Pintu lipat yang dirawat dengan cara benar bisa bertahan bertahun-tahun tanpa perbaikan besar. Sebagian besar perawatan itu tidak memerlukan alat khusus, hanya kebiasaan yang konsisten sejak hari pertama pemakaian.
+
+## Pertanyaan yang sering muncul
+
+### Dari mana sebaiknya pintu lipat ditarik?
+Dari pegangan di daun pertama, bukan dari tepi daun yang jauh dari engsel. Tarik perlahan sampai daun mulai melipat, lalu dorong sisa daun dari sisi tepi agar lipatan rapi. Kalau pegangan hilang, pasang pegangan baru daripada menarik tepi daun.
+
+### Bagaimana urutan membuka dan menutup pintu lipat?
+Saat membuka, mulai dari daun yang paling dekat kantong parkir, lalu ikuti daun berikutnya sampai seluruh rangkaian terkumpul di sisi yang sama. Saat menutup, mulai dari daun terjauh. Untuk sistem yang bisa dibuka dari dua arah, tanyakan urutannya saat serah terima.
+
+### Kenapa grendel sering bengkok?
+Grendel dipaksa masuk saat daun belum rapat. Dorong daun sampai kedua tepi bersentuhan, baru geser grendel. Kalau terasa berat, berarti daun belum rapat, bukan grendel yang macet.
+
+### Seberapa sering rel dan roda perlu dibersihkan?
+Rel dan roda cukup dibersihkan dua kali setahun dengan kuas dan penyedot debu. Untuk ruangan dekat jalan raya atau sering terkena debu, jadwalkan lebih sering. Jangan menyemprot rel dengan pelumas berlebih.

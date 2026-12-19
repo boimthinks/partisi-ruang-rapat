@@ -45,6 +45,13 @@ Patokan umum untuk ruang rapat adalah sekitar tiga ratus sampai lima ratus lux d
 
 Untuk ruang yang sering berganti fungsi, sebaiknya pasang lampu dengan intensitas yang bisa diatur. Peredup lampu memungkinkan ruangan dipakai untuk presentasi dengan cahaya rendah, lalu dinaikkan saat rapat kerja biasa.
 
+| Kondisi atau fungsi ruangan | Kebutuhan cahaya | Catatan |
+|---|---|---|
+| Ruang rapat dengan meja dan dokumen | 300 sampai 500 lux di permukaan meja | Kombinasi lampu plafon merata dan lampu tambahan di atas meja |
+| Ruang presentasi dengan proyektor | Lebih rendah, lampu dapat diredam | Gunakan lampu dengan intensitas yang bisa diatur |
+| Ruangan tanpa jendela | Panel terang dan permukaan tidak mengkilap | Panel gelap menyerap cahaya dan membuat sudut redup |
+| Ruangan yang dibagi dua atau tiga | Satu zona lampu per ruangan, saklar terpisah | Semua lampu dalam satu saklar membuat ruangan kosong tetap menyala |
+
 ## Bayangan pada permukaan panel
 
 Panel partisi dengan finishing kain atau HPL memantulkan cahaya secara berbeda.
@@ -100,3 +107,17 @@ Kesalahan ketiga adalah mengabaikan lampu darurat. Partisi mengubah jalur evakua
 Kesalahan keempat adalah memasang lampu gantung terlalu rendah. Lampu akan bertabrakan dengan rel atau menghalangi panel saat dibuka.
 
 Untuk memilih tipe yang sesuai kebutuhan, lihat halaman tipe Samowa Persection di situs ini. Pencahayaan yang direncanakan bersama partisi membuat ruangan tetap nyaman dipakai, baik dalam keadaan terbuka maupun terbagi.
+
+## Pertanyaan yang sering muncul
+
+### Bagaimana cara menata lampu agar tidak bertabrakan dengan rel partisi?
+Pindahkan baris lampu ke dua sisi rel, sehingga masing-masing ruangan hasil pembagian punya baris lampu sendiri. Untuk lampu gantung, rel bisa diturunkan sedikit, tetapi bayangan rel di lantai tetap perlu dipertimbangkan.
+
+### Berapa kebutuhan cahaya untuk ruang rapat?
+Patokan umum untuk ruang rapat adalah sekitar 300 sampai 500 lux di permukaan meja. Angka ini bisa dicapai dengan kombinasi lampu plafon merata dan lampu tambahan di atas meja.
+
+### Perlukah saklar dipisah per ruangan?
+Perlu. Rangkaian lampu sebaiknya dibagi per zona yang mengikuti potensi pembagian ruangan, dan saklarnya dipisah per zona. Kalau semua lampu dikendalikan satu saklar, ruangan yang tidak dipakai tetap menyala dan boros energi.
+
+### Apa yang perlu diperiksa setelah partisi dan lampu terpasang?
+Bagi ruangan menjadi dua, lalu ukur cahaya di beberapa titik meja pada masing-masing bagian. Periksa bayangan rel di lantai, tutup seluruh partisi untuk melihat apakah ada sudut ruangan yang gelap, dan uji pencahayaan darurat bersamaan dengan pengujian partisi.

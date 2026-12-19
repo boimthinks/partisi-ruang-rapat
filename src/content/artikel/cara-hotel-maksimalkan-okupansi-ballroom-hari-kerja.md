@@ -73,3 +73,17 @@ Sebelum memutuskan untuk memasang sekat bergerak di ballroom hotel Anda, lakukan
 - Layanan purna jual, ketersediaan suku cadang roda bearing, dan teknisi lokal bersertifikat.
 
 Jika manajemen Anda berencana mengoptimalkan okupansi ruang pertemuan dan mendongkrak pendapatan banquet hari kerja, hubungi tim teknis Pireki melalui hotline WhatsApp 0823-7673-7701. Tim konsultan kami siap membantu survei lokasi, pengukuran teknis, serta simulasi denah modular gratis untuk gedung hotel Anda di seluruh Indonesia.
+
+## Pertanyaan yang sering muncul
+
+### Bagaimana partisi modular meningkatkan okupansi ballroom di hari kerja?
+Partisi modular memungkinkan satu aula besar disekat menjadi dua atau tiga ruang pertemuan berukuran sedang dalam hitungan menit. Hotel jadi bisa melayani beberapa acara rapat korporat atau seminar instansi secara paralel pada hari kerja, tanpa menunggu pesta pernikahan akhir pekan.
+
+### Berapa potensi tambahan omzet dari simulasi di artikel?
+Pada simulasi tiga ruang modular dengan 80 peserta per ruang dan paket Rp350.000 per orang per hari, total omzet hari kerja empat hari mencapai Rp336.000.000. Ballroom konvensional tanpa sekat hanya Rp28.000.000 karena terisi satu hari. Selisih tambahannya Rp308.000.000 per pekan.
+
+### Apakah partisi merusak karpet ballroom?
+Sistem yang dipakai memakai rel gantung di plafon tanpa rel lantai. Karpet ballroom tetap mulus, tidak ada parit logam yang perlu dibobok, dan tamu tidak berisiko tersandung.
+
+### Bagaimana mencegah suara bocor antar acara?
+Gunakan panel akustik dengan peredam Rockwool 60 kg/m³ dan mekanisme mechanical jack device. Saat tuas diputar, bantalan karet neoprene di bagian atas dan bawah panel menekan rel dan lantai sehingga celah udara tertutup rapat.

@@ -53,3 +53,17 @@ Pilihlah sistem partisi geser movable wall apabila ruangan Anda difungsikan untu
 Pilihlah sistem pintu lipat apabila prioritas utama Anda adalah kepraktisan buka-tutup ruangan harian dan efisiensi anggaran. Pintu lipat sangat cocok untuk ruang kelas tutorial, aula kantor dinas, ruang serbaguna tempat ibadah, atau ruang pelatihan karyawan yang memerlukan perubahan tata ruang cepat dalam hitungan menit. Dari segi investasi biaya, tipe pintu lipat memiliki harga per meter persegi yang lebih ekonomis dibanding movable wall berspesifikasi kedap suara penuh.
 
 CV Pireki Asia memproduksi kedua sistem penyekat ruangan ini di fasilitas pabrikasi mandiri dengan standar material heavy duty, sertifikasi garansi resmi, dan kelengkapan sertifikat TKDN Kementerian Perindustrian. Anda dapat mengirimkan ukuran bentang opening dan denah ruangan untuk mendapatkan simulasi estimasi rab partisi dan konsultasi teknis gratis bersama tim sales engineer kami melalui kontak resmi WhatsApp 0823-7673-7701.
+
+## Pertanyaan yang sering muncul
+
+### Apa perbedaan mendasar partisi geser dan pintu lipat?
+Panel partisi geser movable wall berdiri bebas secara mandiri tanpa engsel penghubung antar daun, digantung oleh roda bearing pada rel gantung. Pintu lipat menyatukan seluruh daun dengan engsel kupu-kupu heavy duty dan bergerak bersama seperti akordeon.
+
+### Mana yang lebih kedap suara?
+Partisi geser movable wall dengan mechanical jack device dan Rockwool densitas tinggi bisa meredam suara hingga 60 desibel. Pintu lipat dengan engsel dan tanpa dongkrak mekanis berada di kategori semi-redam, sekitar 30 sampai 38 desibel.
+
+### Mana yang lebih mudah diparkir?
+Panel movable wall bisa diparkir di luar garis bukaan, misalnya di lemari ceruk dinding atau lorong samping, sehingga lebar bentang ruangan tetap bisa dimanfaatkan penuh. Pintu lipat menumpuk di tepi bentang bukaan sehingga lebar bersih ruangan berkurang selebar tumpukan panel.
+
+### Kapan sebaiknya memilih pintu lipat?
+Pintu lipat cocok untuk ruang kelas tutorial, aula kantor dinas, ruang serbaguna tempat ibadah, atau ruang pelatihan karyawan yang memerlukan perubahan tata ruang cepat dengan anggaran lebih ekonomis.

@@ -86,3 +86,17 @@ Meskipun komponen mekanik jack terbuat dari baja galvanis anti karat, perawatan 
 Perawatan mencakup pemberian pelumas berbasis litium pada roda gigi eksentrik internal serta pemeriksaan elastisitas karet neoprene. Teknisi juga mengukur kerataan celah dorong guna memastikan seluruh modul menerima tekanan lantai yang seimbang.
 
 Bagi pengelola gedung di berbagai kota besar, ketersediaan komponen orisinal dan garansi resmi pabrikan memberikan kepastian operasional jangka panjang. Tim teknisi CV Pireki Asia melayani konsultasi perhitungan kebutuhan bukaan dan estimasi harga partisi geser untuk seluruh wilayah Indonesia, mulai dari instalasi partisi geser Surabaya hingga perakitan partisi ruang rapat Jakarta.
+
+## Pertanyaan yang sering muncul
+
+### Apa itu mechanical jack device pada partisi geser?
+Susunan mekanik baja dan tuas eksentrik yang terpasang di dalam modul panel. Komponennya meliputi poros pemutar, batang transmisi vertikal, pegas penekan elastis, serta bantalan karet neoprene sintetis.
+
+### Bagaimana cara mengunci panel dengan mechanical jack?
+Operator memasukkan kunci engkol ke lubang pada sisi samping daun pintu, lalu memutar tuas 180 derajat. Batang dorong atas dan bawah mendorong rubber seal mengembang 25 sampai 30 milimeter hingga menekan rel plafon dan lantai.
+
+### Kenapa karet sapu konvensional kurang efektif?
+Karet sapu hanya mengandalkan gesekan pasif, sehingga rentan bocor di kontur nat lantai, mudah aus dalam hitungan bulan, dan bisa menggores marmer atau merusak karpet. Mechanical jack memberi tekanan aktif dua arah yang seragam.
+
+### Seberapa sering mechanical jack perlu diperiksa?
+Pemeriksaan rutin dilakukan setiap enam sampai dua belas bulan oleh teknisi. Perawatan mencakup pelumasan roda gigi eksentrik internal dengan pelumas berbasis litium dan pemeriksaan elastisitas karet neoprene.

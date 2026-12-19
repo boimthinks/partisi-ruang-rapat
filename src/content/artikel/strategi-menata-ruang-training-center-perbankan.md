@@ -69,3 +69,17 @@ Kedua, rencanakan ceruk parkir (*stacking pocket*) yang tepat. Penempatan tumpuk
 Ketiga, pilihlah produsen partisi yang mengelola fasilitas pabrik mandiri dan menyediakan jaminan ketersediaan suku cadang resmi. Langkah ini melindungi investasi gedung dari kendala teknis jangka panjang serta memudahkan estimasi rab partisi yang transparan sesuai anggaran korporasi.
 
 Bagi pengelola fasilitas gedung perkantoran dan institusi keuangan yang merencanakan pengadaan penyekat aula di Sumatera, Anda dapat meninjau detail wilayah operasional kami melalui halaman [layanan partisi ruang rapat Lampung](/lokasi/lampung/). Tim teknisi CV Pireki Asia siap membantu survei lokasi, pengukuran bentang ruangan, asistensi struktur balok, hingga pemasangan bergaransi resmi.
+
+## Pertanyaan yang sering muncul
+
+### Apa solusi untuk aula perbankan yang jarang dipakai?
+Gunakan partisi lipat modular sehingga aula utama bisa menjadi ruang kelas pelatihan dan ruang rapat pimpinan dalam hitungan menit. Saat tidak dibutuhkan, seluruh modul dilipat menempel di samping pilar struktural.
+
+### Apakah pemasangan partisi merusak karpet atau granit aula?
+Tidak, karena sistem memakai rel gantung di plafon yang menyalurkan beban ke balok beton atau rangka baja WF. Ketiadaan rel bawah membuat karpet wol atau ubin granit tetap utuh tanpa dibobok.
+
+### Apa saja tiga konfigurasi denah yang bisa dibentuk?
+Format aula akbar tanpa sekat untuk town hall meeting, tata letak ruang kelas untuk pelatihan, dan format meja lingkar pimpinan atau U-shape boardroom untuk rapat tertutup yang privat.
+
+### Bagaimana dengan kebutuhan ruang yang lebih kedap suara?
+Tipe lipat dapat dikombinasikan dengan Sorepa Pro yang memakai Rockwool densitas 80 kg/m³ dan mampu meredam kebisingan hingga 60 dB untuk ruangan direksi.

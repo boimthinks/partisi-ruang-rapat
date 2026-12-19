@@ -57,6 +57,14 @@ Partisi geser tidak dibongkar. Dua orang bisa membuka panel dan memarkirnya di s
 
 Untuk kebutuhan anggaran, perbandingan biaya partisi lipat dan partisi ekonomis bisa dilihat pada [halaman simulasi biaya partisi ruang rapat](/harga/). Angkanya membantu, tetapi keputusan tetap bergantung pada frekuensi perubahan ruang yang dibutuhkan.
 
+| Aspek | Sekat kaca permanen | Partisi geser movable wall |
+|---|---|---|
+| Fleksibilitas denah | Mengunci denah, ruangan tidak bisa menyusut | Satu aula bisa dibuka untuk acara besar atau dibagi beberapa ruang |
+| Peredaman suara | Kaca tunggal tipis mudah bergetar; kaca akustik butuh dua lapis dan rangka lebih tebal | Panel rockwool 60 kg/m³ atau Sorepa Pro rockwool 80 kg/m³ hingga 60 dB |
+| Rel lantai | Tidak memakai rel lantai | Rel gantung di plafon, lantai tetap rata |
+| Biaya perubahan | Bongkar rangka, tambal lantai dan plafon, beberapa hari, ruangan tidak bisa dipakai | Tidak dibongkar, dua orang bisa memarkir panel dalam kurang dari 15 menit |
+| Cocok untuk | Ruang yang tidak berubah fungsi, ruang server, ruang arsip, ruang tunggu | Ruang rapat dengan jadwal padat dan jumlah peserta berubah-ubah |
+
 ## Kapan sekat kaca permanen masih pilihan tepat
 
 Kaca permanen tetap masuk akal pada beberapa kondisi. Ruang yang tidak akan berubah fungsi selama sepuluh tahun ke depan, misalnya ruang server atau ruang arsip. Ruang yang memang perlu terlihat dari koridor untuk alasan pengawasan juga lebih cocok memakai kaca.
@@ -76,3 +84,17 @@ Hal terakhir yang sering terlewat adalah finishing. Panel partisi bisa dilapisi 
 Contoh penerapan partisi geser pada gedung kantor bisa dilihat di [Samowa Persection di Gedung Perkantoran Metro Jakarta](/proyek/samowa-persection-kantor-metro-jakarta/). Untuk membandingkan sistem gerak lainnya, baca [perbedaan partisi geser movable wall dan pintu lipat](/blog/perbedaan-partisi-geser-movable-wall-vs-pintu-lipat/).
 
 Kaca permanen dan partisi geser sama-sama punya tempat. Yang membedakan adalah seberapa sering denah ruang perlu berubah dan seberapa serius privasi suara di dalamnya. Dua pertanyaan itu lebih menentukan daripada selera tampilan.
+
+## Pertanyaan yang sering muncul
+
+### Apa keunggulan utama partisi geser dibanding kaca permanen?
+Partisi geser memungkinkan luas ruang diubah tanpa membongkar apa pun. Satu ruangan besar bisa dipakai sebagai aula pada pagi hari dan dua ruang rapat pada siang hari, tergantung jadwal.
+
+### Apakah partisi geser bisa sama kedap suara dengan kaca?
+Panel partisi akustik dirancang dengan massa dan rongga peredam, misalnya Sorepa Pro memakai rockwool 80 kg/m³, multiplek 12 mm, dan sheet foam akustik 3 mm dengan klaim peredaman hingga 60 dB. Kaca permanen juga bisa dibuat akustik dengan dua lapis dan rongga udara, tetapi biayanya naik dan rangkanya lebih tebal.
+
+### Apakah partisi geser memerlukan rel di lantai?
+Sistem yang dipasang memakai rel gantung di plafon. Beban panel disalurkan ke balok gantung di atas, lantai tetap rata, karpet tidak perlu dipotong, dan tidak ada ambang yang membuat orang tersandung.
+
+### Kapan sekat kaca permanen masih pilihan tepat?
+Pada ruang yang tidak akan berubah fungsi selama sepuluh tahun ke depan, misalnya ruang server atau ruang arsip. Kaca juga cocok bila yang dibutuhkan hanya pemisah visual dan privasi audio bukan prioritas utama.

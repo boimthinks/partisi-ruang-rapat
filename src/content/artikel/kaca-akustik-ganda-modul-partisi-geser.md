@@ -25,6 +25,13 @@ Kaca ganda bekerja dengan prinsip berbeda. Rongga udara di antara dua lembar kac
 
 Yang menentukan bukan hanya jumlah lembar, tetapi lebar rongga, massa masing-masing lembar, dan kerapatan tepi.
 
+| Aspek | Kaca tunggal | Kaca ganda |
+|---|---|---|
+| Cara meredam | Ketebalan berapa pun tetap meneruskan suara | Rongga udara memutus jalur getaran, suara melewati dua massa dan satu rongga |
+| Rongga dan massa | Tidak ada rongga | Rongga 2 sampai 5 sentimeter, massa kedua lembar sebaiknya tidak sama, misalnya 6 dan 8 milimeter |
+| Berat modul | Lebih ringan | Menambah puluhan kilogram pada luas 1,5 m² dengan tebal gabungan 14 milimeter, trolley perlu dihitung ulang |
+| Kapan tidak dianjurkan | Kaca tunggal tidak cukup untuk privasi suara | Peredaman maksimal lebih efektif dengan panel solid, modul yang sering bongkar pasang berisiko rusak, plafon terbatas bisa terbebani |
+
 ## Lebar rongga dan massa yang tidak sama
 
 Rongga udara yang terlalu sempit membuat kedua kaca berperilaku seperti satu massa. Jarak yang terlalu lebar menambah berat modul tanpa manfaat sebanding.
@@ -100,3 +107,17 @@ Pada modul yang sering dibongkar pasang, kaca ganda menambah risiko kerusakan sa
 Pada bangunan dengan struktur plafon terbatas, tambahan berat kaca ganda bisa membebani rel dan balok. Perhitungan struktur perlu dilakukan sebelum memutuskan.
 
 Untuk memahami dasar peredaman material, lihat pembahasan material akustik 60 dB. Kombinasi kaca dan panel akustik yang tepat membuat partisi tetap terlihat ringan tanpa mengorbankan privasi acara.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa kaca tunggal tidak cukup untuk meredam suara?
+Kaca tunggal dengan ketebalan berapa pun tetap meneruskan suara karena massanya terbatas. Menambah ketebalan membantu, tetapi kenaikan peredaman tidak sebanding dengan kenaikan berat.
+
+### Berapa lebar rongga kaca ganda yang masuk akal untuk modul geser?
+Rongga yang masih masuk akal berkisar dua sampai lima sentimeter. Di bawah dua sentimeter, manfaat kaca ganda menurun tajam, sedangkan rongga terlalu lebar menambah berat modul tanpa manfaat sebanding.
+
+### Apakah dua lembar kaca ganda sebaiknya sama tebal?
+Sebaiknya tidak sama. Kombinasi kaca enam milimeter dan delapan milimeter lebih baik daripada dua lembar kaca enam milimeter, karena perbedaan massa mengurangi kesamaan frekuensi kritis kedua lembar.
+
+### Kapan kaca ganda tidak dianjurkan?
+Pada ruangan yang menuntut peredaman maksimal, panel solid dengan material akustik lebih efektif. Pada modul yang sering dibongkar pasang, kaca ganda menambah risiko kerusakan. Pada bangunan dengan plafon terbatas, tambahan berat kaca ganda bisa membebani rel dan balok.

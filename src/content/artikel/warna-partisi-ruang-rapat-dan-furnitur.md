@@ -63,6 +63,13 @@ HPL memantulkan cahaya lebih rata dan warna tampak lebih terang. Motif kayu pada
 
 Panel dengan kain lebih sulit dibersihkan daripada HPL. Noda kopi pada kain sulit hilang total, sementara HPL bisa dilap. Untuk ruang rapat yang sering dipakai makan siang bersama, HPL pada bagian bawah panel lebih praktis.
 
+| Aspek | Kain akustik | HPL |
+|---|---|---|
+| Tampilan warna | Lebih pekat dan redup, tidak menyilaukan | Lebih terang dan rata, motif kayu punya arah serat |
+| Pantulan cahaya | Menyerap cahaya, cocok untuk presentasi | Memantulkan cahaya lebih rata |
+| Perawatan | Noda kopi sulit hilang total | Bisa dilap, praktis untuk ruang yang sering makan siang |
+| Catatan pemasangan | Permukaan tidak mengkilap | Arah serat harus konsisten antar daun panel |
+
 ## Warna untuk ruangan yang sering dibagi
 
 Partisi yang membagi satu aula menjadi dua atau tiga ruangan punya masalah warna tersendiri.
@@ -86,3 +93,17 @@ Kesalahan keempat adalah memesan panel dengan warna gelap untuk ruangan kecil ta
 Contoh penerapan partisi pada gedung kantor bisa dilihat di [Samowa Persection di Gedung Perkantoran Metro Jakarta](/proyek/samowa-persection-kantor-metro-jakarta/). Untuk melihat pilihan finishing dan spesifikasi panel, buka halaman [layanan partisi untuk gedung kantor](/kantor/).
 
 Warna yang dipilih bersama furnitur membuat ruangan tetap nyaman dipakai, baik saat partisi terbuka maupun tertutup. Pada akhirnya, panel yang serasi dengan isi ruangan akan lebih jarang dibongkar dan diganti.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa warna panel partisi tidak bisa dipilih dari contoh kecil?
+Karena panel menutupi bidang luas, warna panel bertindak seperti warna dinding utama. Pada bidang luas, warna yang tampak netral di contoh kecil bisa terlihat lebih gelap atau kekuningan. Minta contoh panel berukuran minimal satu meter persegi lalu tempelkan di ruangan sebenarnya.
+
+### Bagaimana urutan memilih warna panel yang disarankan?
+Mulai dari pekerjaan yang paling sulit diubah, seperti karpet dan meja rapat. Warna panel sebaiknya mengikuti keduanya. Setelah itu tentukan nada dasar ruangan, lalu bandingkan dengan contoh panel di bawah cahaya lampu ruangan.
+
+### Warna apa yang cocok untuk ruang rapat tanpa jendela?
+Panel dengan warna terang dan permukaan tidak mengkilap biasanya paling nyaman. Panel gelap menyerap cahaya dan membuat sudut ruangan tampak redup. Kalau ingin kesan berwibawa, warna gelap bisa dipakai pada satu sisi saja, misalnya sisi layar presentasi.
+
+### Lebih praktis kain akustik atau HPL untuk panel?
+Kain akustik menyerap cahaya dan tidak menyilaukan, cocok untuk ruang rapat yang sering presentasi. HPL lebih mudah dilap, cocok untuk ruang rapat yang sering dipakai makan siang bersama. Pada HPL bermotif kayu, arah serat harus konsisten antar daun panel.
