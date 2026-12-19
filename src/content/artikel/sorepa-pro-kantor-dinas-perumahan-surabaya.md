@@ -1,5 +1,5 @@
 ---
-title: "Partisi Sorepa Pro Ruang Rapat Pimpinan Dinas Perumahan Surabaya"
+title: "Partisi Sorepa Pro Ruang Rapat Dinas Perumahan Surabaya"
 description: "Pemasangan partisi geser kedap suara Sorepa Pro dengan finishing HPL motif kayu elegan pada ruang rapat koordinasi utama Kantor Dinas Perumahan Rakyat Surabaya."
 date: "2026-02-05"
 label: "proyek"

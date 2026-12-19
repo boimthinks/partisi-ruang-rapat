@@ -1,5 +1,5 @@
 ---
-title: "Batas Toleransi Defleksi Balok Gantung Plafon"
+title: "Batas Toleransi Defleksi Balok Gantung Plafon Partisi"
 description: "Batas lendutan balok gantung yang masih layak untuk partisi geser, cara mengukurnya di lapangan, dan gejala awal defleksi yang sering terlewat."
 date: 2026-12-07
 label: "teknis"

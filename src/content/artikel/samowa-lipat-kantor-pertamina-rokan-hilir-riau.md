@@ -1,5 +1,5 @@
 ---
-title: "Partisi Lipat Samowa Ruang Rapat Kantor Pertamina Rokan Hilir Riau"
+title: "Partisi Lipat Samowa Ruang Rapat Pertamina Rokan Hilir Riau"
 description: "Dokumentasi instalasi partisi lipat tipe Samowa semi-redam suara untuk ruang rapat operasional dan ruang koordinasi lapangan PT Pertamina di Rokan Hilir, Riau."
 date: "2026-03-20"
 label: "proyek"

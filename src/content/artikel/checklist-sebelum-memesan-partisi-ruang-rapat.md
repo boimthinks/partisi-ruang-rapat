@@ -1,5 +1,5 @@
 ---
-title: "Checklist Sebelum Memesan Partisi Ruang Rapat"
+title: "Checklist Sebelum Memesan Partisi Ruang Rapat Kedap Suara"
 description: "Daftar periksa sebelum memesan partisi ruang rapat, dari ukuran bukaan dan arah parkir panel sampai kesiapan listrik serta akses material."
 date: 2026-12-09
 label: "blog"

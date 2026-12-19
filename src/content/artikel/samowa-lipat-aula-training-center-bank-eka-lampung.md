@@ -1,5 +1,5 @@
 ---
-title: "Partisi Lipat Samowa Aula Training Center Bank EKA Bandar Lampung"
+title: "Partisi Lipat Samowa Aula Training Center Bank EKA Lampung"
 description: "Dokumentasi instalasi partisi lipat tipe Samowa pada aula serbaguna dan ruang training center PT BPR Eka Bumi Artha (Bank EKA) di Kota Bandar Lampung."
 date: "2026-10-23"
 label: "proyek"

@@ -1,5 +1,5 @@
 ---
-title: "Kaca Akustik Ganda pada Modul Partisi Geser"
+title: "Kaca Akustik Ganda pada Modul Partisi Geser Kedap Suara"
 description: "Cara memasang kaca akustik ganda pada modul partisi geser, dari lebar rongga udara, jenis kaca, sampai titik bocor suara di sekitar rangka modul."
 date: 2026-12-08
 label: "teknis"

@@ -1,5 +1,5 @@
 ---
-title: "Partisi Geser Samowa Persection Gedung Perkantoran Metro Jakarta"
+title: "Partisi Geser Samowa Persection Gedung Metro Jakarta"
 description: "Solusi penataan ruang pertemuan modular dengan partisi geser per-panel Samowa Persection pada ruang rapat manajemen gedung perkantoran Metro di Jakarta."
 date: "2026-03-05"
 label: "proyek"

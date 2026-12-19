@@ -1,5 +1,5 @@
 ---
-title: "Partisi Geser Samowa Persection Fakultas Kedokteran UMI Makassar"
+title: "Partisi Geser Samowa Fakultas Kedokteran UMI Makassar"
 description: "Pemasangan partisi geser persection tipe Samowa untuk ruang sidang komite medik, laboratorium tutorial, dan ruang ujian OSCE Fakultas Kedokteran UMI Makassar."
 date: "2026-03-12"
 label: "proyek"

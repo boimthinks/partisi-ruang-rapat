@@ -1,5 +1,5 @@
 ---
-title: "Partisi Kedap Suara Sorepa Pro Ruang Rapat RSJ Grhasia Yogyakarta"
+title: "Partisi Kedap Suara Sorepa Pro Ruang Rapat RSJ Grhasia"
 description: "Instalasi partisi geser kedap suara Sorepa Pro 60 dB untuk aula pertemuan dan ruang rapat koordinasi tenaga medis di Rumah Sakit Jiwa Grhasia Yogyakarta."
 date: "2026-02-15"
 label: "proyek"

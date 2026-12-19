@@ -1,5 +1,5 @@
 ---
-title: "Pencahayaan untuk Ruangan dengan Partisi Geser"
+title: "Pencahayaan Ruangan dengan Partisi Geser: Panduan Teknis"
 description: "Cara menata lampu di ruangan yang memakai partisi geser, dari posisi lampu terhadap jalur rel sampai kebutuhan cahaya per fungsi ruangan."
 date: 2026-12-09
 label: "blog"

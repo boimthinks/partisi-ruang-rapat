@@ -1,5 +1,5 @@
 ---
-title: "Partisi Geser Sorepa Prima Ballroom Hotel Ayola Signature Batam"
+title: "Partisi Geser Sorepa Prima Ballroom Hotel Ayola Batam"
 description: "Pemasangan movable wall Sorepa Prima kedap suara dengan sistem cross track untuk zonasi fleksibel meeting room dan grand ballroom Hotel Ayola Signature Batam."
 date: "2026-02-25"
 label: "proyek"
