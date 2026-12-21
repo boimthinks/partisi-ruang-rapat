@@ -1,14 +1,14 @@
 ---
 title: "Merawat Roda Bearing dan Rel Gantung Partisi agar Ringan"
 description: "Roda bearing dan rel gantung partisi ruang rapat yang dirawat benar tetap ringan bertahun-tahun. Ini titik pelumasan, tanda keausan, dan jadwal servisnya."
-date: 2026-12-16
+date: 2026-12-21
 label: "blog"
 aplikasi: "kantor"
 tipe: "Sorepa Pro"
 lokasi: "Jakarta"
 image: "/img/merawat-roda-bearing-rel-gantung-partisi-ringan.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Di gedung kantor, panel partisi ruang rapat yang beratnya ratusan kilogram bisa digeser dengan satu tangan. Itu bukan karena panelnya ringan, melainkan karena roda bearing dan rel gantung bekerja sebagaimana mestinya. Begitu salah satu komponen itu mulai aus, panel yang sama terasa seperti didorong melawan pasir.
