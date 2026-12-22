@@ -1,14 +1,14 @@
 ---
 title: "Membersihkan Noda Partisi HPL dan Kain Akustik Tanpa Merusak"
 description: "Noda pada permukaan partisi ruang rapat berbeda cara membersihkannya. Panduan aman untuk finishing HPL, kain akustik, dan panel bermotif di gedung."
-date: 2026-12-17
+date: 2026-12-23
 label: "blog"
 aplikasi: "hotel"
 tipe: "Sorepa Prima"
 lokasi: "Batam"
 image: "/img/membersihkan-noda-partisi-hpl-kain-akustik.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Setelah acara selesai, panel partisi biasanya menerima bagian pekerjaan yang paling tidak menyenangkan. Ada bekas jari, tumpahan minuman, dan kadang noda yang tidak diketahui asalnya. Staf kebersihan lalu memakai pembersih apa pun yang tersedia, dan di situlah kerusakan permanen pada sekat ballroom hotel sering terjadi.
