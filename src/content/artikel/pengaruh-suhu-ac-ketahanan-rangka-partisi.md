@@ -1,14 +1,14 @@
 ---
 title: "Pengaruh Suhu AC pada Ketahanan Rangka Partisi Ruang Rapat"
 description: "Ruangan ber-AC dingin terus-menerus memengaruhi rangka, seal, dan finishing partisi. Ini bagian yang bekerja paling keras dan cara memeriksanya berkala."
-date: 2026-12-18
+date: 2026-12-23
 label: "blog"
 aplikasi: "kantor"
 tipe: "Sorepa Pro"
 lokasi: "Surabaya"
 image: "/img/pengaruh-suhu-ac-ketahanan-rangka-partisi.webp"
 author: "Tim Edukasi Pireki"
-draft: true
+draft: false
 ---
 
 Ruang rapat di gedung kantor biasanya disetel dingin, sekitar dua puluh sampai dua puluh tiga derajat, dan dibiarkan begitu sepanjang hari kerja. Panel partisi meeting room kantor yang berdiri di ruangan itu menerima suhu rendah selama bertahun-tahun.
